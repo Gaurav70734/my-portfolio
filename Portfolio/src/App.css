@@ -1,0 +1,179 @@
+/* App.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background: #111827;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: cyan;
+  font-size: 32px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: cyan;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h3 {
+  color: cyan;
+  font-size: 24px;
+}
+
+.hero-text h1 {
+  font-size: 65px;
+  margin: 20px 0;
+}
+
+.hero-text span {
+  color: cyan;
+}
+
+.hero-text p {
+  line-height: 1.8;
+  color: #cbd5e1;
+  font-size: 18px;
+}
+
+.hero-text button {
+  margin-top: 30px;
+  padding: 14px 28px;
+  border: none;
+  background: cyan;
+  color: black;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.hero-text button:hover {
+  background: white;
+}
+
+.hero-image img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid cyan;
+  box-shadow: 0 0 30px cyan;
+}
+
+.section {
+  padding: 70px 60px;
+}
+
+.section h2 {
+  color: cyan;
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  line-height: 1.8;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.skill {
+  background: #1e293b;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: scale(1.05);
+  background: cyan;
+  color: black;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card h3 {
+  color: cyan;
+  margin-bottom: 15px;
+}
+
+@media(max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 45px;
+  }
+}
